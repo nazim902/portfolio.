@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nazim Mehar Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        
+        /* ===== Global styles ===== */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: #0d1117; color: #c9d1d9; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        h1,h2,h3,h4,h5,h6 { margin-bottom: 10px; }
+        .text-center { text-align: center; }
+
+        /* ===== Navbar ===== */
+        .header { width: 100%; background: #161b22; position: sticky; top: 0; z-index: 100; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 50px; }
+        .logo-heading { color: #58a6ff; font-size: 24px; font-weight: bold; }
+        .menu-list { display: flex; gap: 25px; }
+        .links { color: #c9d1d9; transition: 0.3s; }
+        .links:hover { color: #58a6ff; }
+
+        /* ===== Hero Section ===== */
+        .hero { display: flex; justify-content: center; align-items: center; flex-direction: column; height: 90vh; text-align: center; background: #161b22; }
+        .profile-pic { width: 200px; height: 200px; border-radius: 100%; margin-bottom: 20px; border: 3px solid #58a6ff; object-fit: cover; }
+        .greet-heading { color: #58a6ff; font-size: 24px; }
+        .my-heading { font-size: 50px; color: #c9d1d9; }
+        .sub-heading { font-size: 20px; color: #8b949e; margin-top: 10px; }
+        .btn { padding: 12px 25px; margin: 10px; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
+        .common-btn { background: #58a6ff; color: #0d1117; }
+        .ghost-btn { background: transparent; border: 2px solid #58a6ff; color: #58a6ff; }
+
+        /* ===== Sections ===== */
+        section { padding: 80px 50px; }
+        .my-heading { color: #58a6ff; margin-bottom: 30px; }
+
+        /* ===== Projects ===== */
+        .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .project-card { background: #161b22; padding: 15px; border-radius: 10px; transition: 0.3s; }
+        .project-card:hover { background: #21262d; }
+        .project-card img { width: 100%; border-radius: 10px; margin-bottom: 10px; }
+        .project-card h3 { color: #58a6ff; margin-bottom: 5px; }
+
+        /* ===== Skills ===== */
+        .skills { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .skill-card { background: #161b22; padding: 15px 20px; border-radius: 10px; transition: 0.3s; }
+        .skill-card:hover { background: #21262d; color: #58a6ff; }
+
+        /* ===== Contact ===== */
+        .contact-content { display: flex; flex-wrap: wrap; gap: 50px; justify-content: center; }
+        .contact-details { background: #161b22; padding: 20px; border-radius: 10px; width: 400px; }
+        .contact-text { color: #8b949e; margin-bottom: 10px; }
+
+        /* ===== Footer ===== */
+        .footer { padding: 30px 50px; background: #161b22; text-align: center; color: #8b949e; }
+        .footer-links i { color: #58a6ff; margin: 0 10px; }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            
+            <ul class="menu-list">
+                <li><a class="links" href="#about">About Me</a></li>
+                <li><a class="links" href="#projects">Projects</a></li>
+                <li><a class="links" href="#skills">Skills</a></li>
+                <li><a class="links" href="#contact">Contact Information</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img src="nk2.jpeg" alt="Profile Picture" class="profile-pic">
+        <h3 class="greet-heading">Hello, I'm</h3>
+        <h1 class="my-heading">Nazim Khalid</h1>
+        <h4 class="sub-heading">A Software Engineer </h4>
+    </section>
+
+    <!-- About Me -->
+    <section id="about">
+        <h1 class="my-heading text-center">About Me</h1>
+        <p>Hello! I'm Nazim Mehar, a software engineering student passionate about web design and development. I can create and design websites, and I am currently working on improving my skills in app development while continuously learning new technologies.</p>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h1 class="my-heading text-center">Projects</h1>
+        <div class="projects">
+            <div class="project-card">
+                <h3>Web Design</h3>
+            </div>
+            <div class="project-card">
+                <h3>Web Development</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h1 class="my-heading text-center">Skills</h1>
+        <div class="skills">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React</div>
+            
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section id="contact">
+        <h1 class="my-heading text-center">Contact Information</h1>
+        <div class="contact-content">
+            <div class="contact-details">
+                <h3>Email</h3>
+                <p class="contact-text">nazimmehar46@gmail.com</p>
+                <h3>Phone</h3>
+                <p class="contact-text">03055881590</p>
+                <h3>Address</h3>
+                <p class="contact-text">sialkot punjab</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 All rights reserved | Nazim Khalid Portfolio</p>
+     
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js"
+        integrity="sha512-uKQ39gEGiyUJl4AI6L+ekBdGKpGw4xJ55+xyJG7YFlJokPNYegn9KwQ3P8A7aFQAUtUsAQHep+d/lrGqrbPIDQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>
